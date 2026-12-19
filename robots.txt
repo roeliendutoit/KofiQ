@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.honeyball.co.za/sitemap-index.xml
